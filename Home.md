@@ -63,3 +63,6 @@ ln -s ../../etc/Regions.ini .
 ```
 Use this OpenSim.exe.config file to put the logs in the log folder : 
 [[OpenSim.exe.config file|OpenSim.exe.config]]
+
+# Use
+See the [[xmlrpc-methods|xmlrpc-methods]] page for xmlrpc methods available.
