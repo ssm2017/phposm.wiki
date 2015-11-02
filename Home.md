@@ -13,6 +13,8 @@ Add a file /etc/sudoers.d/phposm containing :
 
 `www-data ALL=(ALL) NOPASSWD: /usr/bin/tmux`
 
+Check if the line `includedir /etc/sudoers.d` is uncommented in /etc/sudoers
+
 You can replace /usr/bin/tmux with a shell script that will check commands before sending them (more secure).
 
 * Define a default shell for tmux to every user
